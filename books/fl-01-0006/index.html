@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ender&#x27;s Game | The Fiction Laboratory</title>
-<meta name="description" content="Ender&#x27;s Game by Orson Scott Card. Packet in development at The Fiction Laboratory.">
-<meta name="robots" content="noindex">
+<meta name="description" content="Where to find Ender&#x27;s Game, the sources behind its Fiction Laboratory packet, and any corrections posted since printing.">
 <style>
 @font-face{
     font-family:"Domine";
@@ -55,31 +54,74 @@ body::after{
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
   line-height:1.62;-webkit-font-smoothing:antialiased;--accent:var(--cyan)}
 .wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,64px) 0}
+.col{max-width:62ch}
 a{color:var(--ink)}
+
 header{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;
   padding:34px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
-header a{text-decoration:none;border-bottom:1.5px solid transparent;padding-bottom:1px}
+header a{text-decoration:none;border-bottom:1.5px solid transparent;padding-bottom:1px;transition:opacity .18s ease}
+header a:hover{opacity:.6}
 header nav{display:flex;gap:18px}
 header nav a{border-bottom:1.5px solid var(--ink)}
+header nav a[aria-current]{border-bottom-color:var(--accent);border-bottom-width:3px}
+header a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .brand{display:flex;align-items:center;gap:13px}.brand .mark{width:30px;height:30px;flex:none;display:block;fill:var(--ink)}header a.mark-link{display:block;line-height:0;border-bottom:none;padding-bottom:0}@media (max-width:560px){.brand .mark{width:26px;height:26px}}
+
 .kicker{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;
   letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);margin:56px 0 14px}
 .kicker::before{content:"";width:34px;height:1.5px;background:var(--accent)}
-h1{font-family:var(--display);font-weight:500;font-size:clamp(2rem,5vw,3.4rem);
-  line-height:1.04;letter-spacing:-.01em;margin:0;max-width:20ch}
-.byline{font-family:var(--display);font-style:italic;font-size:1.3rem;color:var(--ink-soft);margin:18px 0 0}
-.meta{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--ink-soft);margin:30px 0 0;border-top:1.5px solid var(--ink);padding-top:14px}
-.lede{color:var(--ink-soft);max-width:60ch;font-size:1.06rem;margin:26px 0 0}
-.onward{display:flex;flex-wrap:wrap;gap:14px 26px;margin:38px 0 0;
-  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
-.onward a{text-decoration:none;border-bottom:1.5px solid var(--accent);padding-bottom:1px}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(2.2rem,5.6vw,4rem);
+  line-height:1.02;letter-spacing:-.01em;margin:0}
+.byline{font-family:var(--display);font-style:italic;font-size:1.15rem;color:var(--ink-soft);margin:.5rem 0 0}
+
+dl.codes{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:26px 0 0;
+  border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:14px 0}
+dl.codes dt{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-soft);padding-top:3px}
+dl.codes dd{margin:0;font-family:var(--mono);font-size:12px;line-height:1.5}
+dl.codes .code{color:var(--accent);font-weight:700}
+
+.summary{font-size:1.08rem;margin:26px 0 0}
+.lede{color:var(--ink-soft);max-width:62ch}
+
+section{margin-top:clamp(48px,7vh,78px)}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-top:1.5px solid var(--ink);
+  padding-top:14px;margin-bottom:26px}
+.sec-head h2{font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.18em;
+  text-transform:uppercase;margin:0}
+.sec-head .count{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-soft);margin-left:auto}
+h3{font-family:var(--mono);font-weight:700;font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-soft);margin:34px 0 14px}
+
+ul.sources{list-style:none;margin:0;padding:0;max-width:70ch}
+ul.sources li{border-left:1.5px solid var(--ink);padding:2px 0 2px 18px;margin:0 0 22px;
+  transition:border-color .18s ease}
+ul.sources li:hover{border-left-color:var(--accent)}
+p.cite{margin:0}
+p.note{margin:.4rem 0 0;color:var(--ink-soft);font-size:.94rem}
+ul.downloads li{border-left-color:var(--accent)}
+a.buy{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;
+  border:none;padding:15px 30px;margin:4px 0 0;font-family:var(--mono);font-size:12px;
+  font-weight:700;letter-spacing:.18em;text-transform:uppercase;transition:opacity .18s ease}
+a.buy:hover{opacity:.78}
+a.buy:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+a.dl{font-family:var(--mono);font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;
+  font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--accent);padding-bottom:2px}
+a[href^="http"],a[href^="/"]{text-decoration:none;border-bottom:1.5px solid var(--accent);
+  padding-bottom:1px;transition:opacity .18s ease}
+a[href^="http"]:hover,a[href^="/"]:hover{opacity:.6}
+
 footer{position:relative;z-index:1;max-width:1120px;margin:clamp(60px,9vh,110px) auto 0;
   padding:22px clamp(20px,5vw,64px) 56px;border-top:1.5px solid var(--ink);
   display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;
   font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
 footer .ethos{color:var(--ink)}
-footer a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--ink)}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:1px}
+footer a:hover{opacity:.6}
+.stamp{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-soft);margin-top:30px}
+@media (max-width:640px){dl.codes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -95,19 +137,186 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--i
     <a href="/#notify">Get notified</a>
   </nav>
 </header>
-<div class="kicker">Specimen 0006 &middot; Not yet scheduled</div>
+
+<p class="kicker">Specimen FL-01.0006</p>
 <h1>Ender&#x27;s Game</h1>
 <p class="byline">Orson Scott Card, 1985</p>
-<p class="meta">200A Physical Sciences · 500A Social Sciences &middot; 501A Political Science</p>
-<p class="lede">This title is in the library's pool but is not being written yet. It needs a re-read first, and a packet is never drafted from memory of a book.</p>
-<p class="lede">The packets already finished are on the books page, three of them free and
-complete. They are the same eight documents this one will be.</p>
-<div class="onward">
-  <a href="/books/">Browse the library</a>
-  <a href="/pricing.html">What a packet costs</a>
-  <a href="/">The Fiction Laboratory</a>
+
+<dl class="codes">
+  <dt>Primary</dt>
+  <dd><span class="code">200A</span> Physical Sciences · <span class="code">500A</span> Social Sciences</dd>
+  <dt>Focused</dt>
+  <dd><span class="code">501A</span> Political Science</dd>
+</dl>
+
+<div class="col">
+<p class="summary">Ender Wiggin is six years old and a Third, born by government permission in a world with population limits, because the military had already tested his brother and sister and set them both aside: Peter was too uncontrollably violent, and Valentine very nearly lacks the capability for violence at all. The war against the buggers has been running for a hundred years, and the search for a commander who can win it has run nearly as long. Ender is taken to Battle School, a station turning in orbit, where children fight mock wars in a weightless cube and are ranked on a board on the wall. The adults isolate him on purpose, promote him too fast, and make certain he never believes anyone will come to help him. He beats every game they build for him. At Command School he is given a final examination against impossible odds, wins it by destroying the enemy&#x27;s world, and is told afterwards that the simulations were real and the war is over. On Earth, meanwhile, his brother and sister have taken hold of global politics behind two false names. Ender leaves the planet he saved, finds the cocoon of a surviving hive-queen, and spends the rest of a long life carrying her, looking for somewhere she can begin again.</p>
+<p class="lede">The Fiction Laboratory pairs science fiction novels with structured reading packets for science and English classes. This is the companion page for this title: where to find the book, every source behind its packet with live links, and any correction made since the packet was printed.</p>
 </div>
+
+<section>
+  <div class="sec-head"><h2>Where to find the book</h2></div>
+    <h3>Borrow it free</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite"><strong>Your public library.</strong> Search the catalog or ask at the desk. It is one of the most widely held science fiction novels there is, so a copy is rarely far away. Interlibrary loan is free if your branch does not carry it.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>Libby.</strong> <a href="https://libbyapp.com">libbyapp.com</a>. Library ebooks and audiobooks on a phone or tablet, free with a library card.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>Open Library.</strong> <a href="https://openlibrary.org">openlibrary.org</a>. Free borrowing accounts, one copy out at a time, no library card needed.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>Your school library.</strong> Very likely to have it, and often several copies, because it is assigned so often.</p>
+      </li>
+    </ul>
+    <h3>Read free, legally</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite"><strong>Not the novel.</strong> It was published in 1985 and is in copyright. Anything offering a free download is pirating it. The library is the free route, and for this title it is an easy one.</p>
+      </li>
+    </ul>
+    <h3>Buy it</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite"><strong><a href="https://bookshop.org/shop/fictionlab">Bookshop.org</a>.</strong> <a href="https://bookshop.org/a/128744/9781250773012">bookshop.org/9781250773012</a>. Orders send the money to independent bookstores rather than to a warehouse.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>Your local bookshop.</strong> Any independent store can order it within a few days.</p>
+      </li>
+    </ul>
+    <p class="note">Bookshop.org links here are affiliate links. A purchase through one earns the Laboratory a small commission, paid by Bookshop out of its own margin and never added to your price. Borrowing is listed first for a reason, and it is still free.</p>
+    <h3>A note on the shape of it</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite"><strong>Almost every chapter opens with adults talking.</strong> Before Ender appears, a short passage of unattributed dialogue shows the people running Battle School discussing him, usually Graff and one colleague. The reader always knows more than Ender does, and the gap between the two is the book&#x27;s real subject. Students who skim those openings miss the argument.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>A teacher should read it before assigning it.</strong> It is a sustained account of a child being deliberately broken, and it begins when he is six. He is isolated on purpose by adults who explain to one another why it is necessary, and he kills two other children, one after a fight in a shower room, without being told either boy died until near the end. None of it is gratuitous or lingered over. Decide in advance how you will handle a disclosure.</p>
+      </li>
+    </ul>
+    <h3>Keep reading</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite"><strong>Orson Scott Card, <em>Speaker for the Dead</em>.</strong> The sequel, and the book the novel was written to set up. It won both the Hugo and the Nebula the year after this one did.</p>
+      </li>
+    </ul>
+</section>
+
+<section>
+  <div class="sec-head"><h2>Sources</h2><span class="count">21 in total</span></div>
+  <p class="lede">Everything in the packet is built on real research, and most of it is free. If a claim sparks a question, go to the source and check it yourself. That is the whole idea.</p>
+    <h3>Card in his own words</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite">Card, Orson Scott. &quot;Notes on <em>Ender&#x27;s Game</em>.&quot; <em>The Best of the Nebulas</em>, edited by Ben Bova, Tor, 1989, pp. 30-33.</p>
+        <p class="note">The source for most of The Author. Where the battleroom came from, why the trainees are children, and his admission that he had written a play rather than a story.</p>
+      </li>
+    </ul>
+    <h3>The science</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite">Dieks, D. &quot;Communication by EPR Devices.&quot; <em>Physics Letters</em>, vol. 92A, no. 6, 1982, pp. 271-272.</p>
+        <p class="note">Two pages, and the reason the ansible cannot exist. It refutes a real proposal for a faster-than-light communicator, and the refutation produced the no-cloning theorem.</p>
+      </li>
+      <li>
+        <p class="cite">Mermin, N. David. &quot;Is the Moon There When Nobody Looks? Reality and the Quantum Theory.&quot; <em>Physics Today</em>, vol. 38, no. 4, 1985, pp. 38-47.</p>
+        <p class="note">The clearest account of what entanglement does and does not do, and published the same year as this novel.</p>
+      </li>
+      <li>
+        <p class="cite">Behroozi, Fred. &quot;A Simple Derivation of Time Dilation and Length Contraction in Special Relativity.&quot; <em>The Physics Teacher</em>, vol. 52, no. 7, 2014, p. 410.</p>
+        <p class="note">Enough to check Mazer Rackham&#x27;s fifty years against his eight yourself.</p>
+      </li>
+      <li>
+        <p class="cite">Hall, Theodore W. &quot;Inhabiting Artificial Gravity.&quot; AIAA 99-4524, American Institute of Aeronautics and Astronautics, 1999.</p>
+        <p class="note">How fast a station must spin to make gravity, and why spinning it faster makes people ill. Its table of published limits shows how certain a field looks until you compare its sources.</p>
+      </li>
+    </ul>
+    <h3>The novel and its critics</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite">Kessel, John. &quot;Creating the Innocent Killer: <em>Ender&#x27;s Game</em>, Intention, and Morality.&quot; 2004.</p>
+        <p class="note">The most serious objection anyone has made to this book, and the argument The Real Subject is built around. Free.</p>
+      </li>
+      <li>
+        <p class="cite">Miller, Alice. <em>For Your Own Good: Hidden Cruelty in Child-Rearing and the Roots of Violence</em>. Translated by Hildegarde and Hunter Hannum, Farrar, Straus and Giroux, 1983.</p>
+        <p class="note">On the habit of justifying harm to children as done for their benefit, two years before the novel. An argument, not settled science.</p>
+      </li>
+    </ul>
+    <h3>The world it was written into</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite">Marland, S. P., Jr. <em>Education of the Gifted and Talented, Volume I: Report to the Congress of the United States</em>. Department of Health, Education, and Welfare, 1971.</p>
+        <p class="note">The federal definition of a gifted child, including leadership as a qualifying area and a target of 3 to 5 percent. Free.</p>
+      </li>
+      <li>
+        <p class="cite">National Commission on Excellence in Education. <em>A Nation at Risk: The Imperative for Educational Reform</em>. 1983.</p>
+        <p class="note">A federal commission calling American schooling a rising tide of mediocrity and unilateral educational disarmament. Free, and short.</p>
+      </li>
+    </ul>
+    <h3>Did not fit the printed page</h3>
+    <ul class="sources">
+      <li>
+        <p class="cite"><strong>Ghirardi, G. C., A. Rimini, and T. Weber. &quot;A General Argument against Superluminal Transmission through the Quantum Mechanical Measurement Process.&quot;</strong> <em>Lettere al Nuovo Cimento</em>, vol. 27, no. 10, 1980, p. 293. The general proof underneath the Dieks paper: no superluminal signalling can be extracted from quantum measurement at all. <a href="https://link.springer.com">link.springer.com</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>Gould, Stephen Jay. <em>The Mismeasure of Man</em>.</strong> W. W. Norton, 1981. The long history of trying to rank people by a single number, and of finding the ranking the measurer expected. Cite the 1981 text; later editions add material written after this novel.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>Oakes, Jeannie. <em>Keeping Track: How Schools Structure Inequality</em>.</strong> Yale University Press, 1985. The landmark study of what sorting children by measured ability actually does, published the same year as the novel.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>Sen, S., and P. M. Bainum. &quot;The Motion and Stability of a Dual-Spin Satellite During the Momentum Wheel Spin-Up Maneuver.&quot;</strong> AIAA 11th Aerospace Sciences Meeting, 1973. What Battle School&#x27;s non-rotating hub would actually require: a bearing, a torque motor, and a damper to stop the whole assembly wobbling. <a href="https://arc.aiaa.org">arc.aiaa.org</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>O&#x27;Neill, Gerard K. <em>The High Frontier: Human Colonies in Space</em>.</strong> 1976. Why a wheel-shaped school in orbit was a live proposal, not a fantasy, when Card was writing.</p>
+      </li>
+      <li>
+        <p class="cite"><strong>Thiele, R. J., J. K. Ganoung, and F. E. Senator. &quot;An Earth Orbital Artificial Gravity Experiment.&quot;</strong> McDonnell Douglas Astronautics Company, AIAA Weightlessness and Artificial Gravity Meeting, c. 1971. A serious proposal to spin surplus Skylab hardware and measure what happened. <a href="https://arc.aiaa.org">arc.aiaa.org</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>Luo, Yu-Ran. <em>Handbook of Bond Dissociation Energies in Organic Compounds</em>.</strong> CRC Press. Where the numbers behind the Little Doctor come from. Breaking a chemical bond costs energy; it does not release it. <a href="https://routledge.com">routledge.com</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>Clute, John, and David Langford, editors. <em>The Encyclopedia of Science Fiction</em>.</strong> The reference work for publication and award facts, including the Nebula and Hugo sweep. Free. <a href="https://sf-encyclopedia.com">sf-encyclopedia.com</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>Kessel, John. &quot;Creating the Innocent Killer: <em>Ender&#x27;s Game</em>, Intention, and Morality.&quot;</strong> 2004, with a postscript added in 2009. Hosted in full by the author. <a href="https://johnjosephkessel.wixsite.com">johnjosephkessel.wixsite.com</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>Rushe, Dominic. &quot;DC Comics under fire for hiring anti-gay writer to pen Superman.&quot;</strong> <em>The Guardian</em>, February 2013. The contemporaneous report of the episode described in The Author. <a href="https://theguardian.com">theguardian.com</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>Armitage, Hugh. &quot;DC Comics under fire for hiring anti-gay advocate Orson Scott Card.&quot;</strong> <em>Digital Spy</em>, 2013. Covers the petition and Card&#x27;s own published statements. <a href="https://digitalspy.com">digitalspy.com</a></p>
+      </li>
+      <li>
+        <p class="cite"><strong>Holliman, Rebecca. &quot;Op-ed: Why This Fan Plans to Skip &#x27;Ender&#x27;s Game&#x27;.&quot;</strong> <em>The Advocate</em>, July 2013. An opinion piece, and the source for the artist&#x27;s withdrawal from the Superman story and for Card&#x27;s 1990 statement to <em>Sunstone</em>. <a href="https://advocate.com">advocate.com</a></p>
+      </li>
+    </ul>
+</section>
+
+<section>
+  <div class="sec-head"><h2>Updates and corrections</h2></div>
+  <div class="col">
+    <p class="lede">Nothing yet. When a link here dies or a finding is superseded, the correction is posted here rather than left wrong in print.</p>
+  </div>
+</section>
+
+
+<section>
+  <div class="sec-head"><h2>The packet</h2><span class="count">$5 &middot; one time</span></div>
+  <p class="lede">Eight documents as PDFs, in two archives: the complete packet, and a student
+  set holding only the four documents a class should see. Yours to use with every class you
+  teach, this year and every year after. No subscription and no account.</p>
+  <p><a class="buy" href="https://payhip.com/b/bW7z9">Buy the packet &middot; $5</a></p>
+  <p class="note">Checkout is handled by Payhip. Nothing is loaded from them until you follow
+  this link.</p>
+</section>
+
+<p class="stamp">Last reviewed 2026-12-27 &middot; Specimen FL-01.0006</p>
 </div>
+
 <footer>
   <span class="ethos">Open a book. Open the lab.</span>
   <span>&copy; 2026 The Fiction Laboratory &middot; <a href="/privacy.html">Privacy</a> &middot; No Amazon links, ever</span>
